@@ -1,5 +1,8 @@
 # gh-auth-refresh
 
+[![Platform: macOS · Python 3.11+](https://img.shields.io/badge/apple-macOS%20%C2%B7%20Python%203.11%2B-lightgrey?logo=apple&logoColor=white)](#install)
+[![Platform: Linux Python 3.11+](https://img.shields.io/badge/linux-Python%203.11%2B-lightgrey?logo=linux)](#install)
+
 Headlessly mint and install a short-lived GitHub App installation token for GitHub CLI and HTTPS Git operations.
 
 The utility uses a GitHub App's private key to request a new installation token, then atomically writes it to `~/.secrets/GITHUB_TOKEN` with owner-only permissions. It never prints the token. It uses Python and runs on macOS and Linux.
